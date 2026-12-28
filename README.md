@@ -1,6 +1,6 @@
 # V-CLAUDE GOD-OS
 
-![V-CLAUDE](images/vclaude-banner.png)
+![V-CLAUDE](vclaude-banner.png)
 
 **V-CLAUDE** is a personal AI assistant that runs on your own computer. It opens as a desktop
 window (or in your browser), keeps your chats on your machine, and can search the web, read
